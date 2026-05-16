@@ -1,0 +1,15 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Amal Dev",
+      "phone": "1234567890"
+    },
+    {
+      "name": "Amal ",
+      "phone": "894466775",
+      "id": "ouxn3XSOhD4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
